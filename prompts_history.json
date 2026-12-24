@@ -1,0 +1,14 @@
+[
+    {
+        "timestamp": "2026-12-24T22:05:43.846729",
+        "user_input": "Create a modern portfolio website for a third-year CSE student using HTML, CSS and JavaScript.",
+        "category": "Web Development",
+        "generated_prompt": "{\n    \"sections\": [\n        \"Role\",\n        \"Project Objective\",\n        \"Technology Stack\",\n        \"Features\",\n        \"UI Requirements\",\n        \"Expected Output\"\n    ],\n    \"Project Details\": {\n        \"Role\": \"Prompt Engineer\",\n        \"Project Objective\": \"Create a modern and visually appealing portfolio website for a third-year CSE student, adhering to academic guidelines and standards.\",\n        \"Technology Stack\": [\"HTML\", \"CSS\", \"JavaScript\"],\n        \"Features\": [\n            \"Functional and responsive design\",\n            \"Sections for academic achievements, projects, and skills\",\n            \"User-friendly navigation\",\n            \"Modern and visually appealing design\"\n        ],\n        \"UI Requirements\": [\n            \"Clean and organized structure for easy navigation\",\n            \"Include content for academic achievements, projects, and skills\",\n            \"Feedback on website structure and navigation provided by the student\",\n            \"Adhere to academic guidelines and standards\",\n            \"Limited development time and resources\"\n        ],\n        \"Expected Output\": \"A modern and visually appealing portfolio website for a third-year CSE student, with functional and responsive design, sections for academic achievements, projects, and skills, a clean and organized structure for easy navigation, and feedback incorporated.\"\n    }\n}"
+    },
+    {
+        "timestamp": "2026-12-24T22:06:28.454627",
+        "user_input": "Create a modern portfolio website for a CSE student using HTML, CSS and JavaScript.",
+        "category": "Web Development",
+        "generated_prompt": "{\n    \"sections\": [\n        \"Role\",\n        \"Project Objective\",\n        \"Technology Stack\",\n        \"Features\",\n        \"UI Requirements\",\n        \"Expected Output\"\n    ],\n    \"content\": [\n        \"Role: Web Developer\",\n        \"Project Objective: Create a modern portfolio website for a CSE student using HTML, CSS, and JavaScript.\",\n        \"Technology Stack: HTML, CSS, and JavaScript\",\n        \"Features: Use HTML for structuring the website, use CSS for styling, and use JavaScript for interactive elements.\",\n        \"UI Requirements: Ensure the website is modern and visually appealing, targeting a CSE student audience.\",\n        \"Expected Output: A fully functional and modern portfolio website that is accessible and user-friendly for CSE students.\"\n    ]\n}"
+    }
+]
